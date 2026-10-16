@@ -11,6 +11,8 @@
     h1 { margin:0 0 8px; font:700 38px/1.15 Georgia,serif; }
     h2 { margin:34px 0 8px; font:700 23px/1.25 Georgia,serif; }
     p { margin:10px 0; }
+    ul { margin:10px 0; padding-left:24px; }
+    li { margin:4px 0; }
     .updated { color:var(--muted); margin-bottom:34px; }
     a { color:#47765c; }
     footer { margin-top:42px; padding-top:18px; border-top:1px solid #ddd5ca; color:var(--muted); font-size:14px; }
@@ -19,9 +21,9 @@
 <body>
 <main>
   <h1>TapSense Privacy Policy</h1>
-  <p class="updated">Last updated: September 16, 2026</p>
+  <p class="updated">Last updated: October 15, 2026</p>
 
-  <p>TapSense (“we”, “us”, or “the app”) helps you read books, look up words, and practice vocabulary. This policy explains what information is processed when you use TapSense.</p>
+  <p>TapSense ("we", "us", or "the app") helps you read books, look up words, and practice vocabulary. This policy explains what information is processed when you use TapSense.</p>
 
   <h2>Information stored on your device</h2>
   <p>Books you import, pasted text, camera-captured text, reading progress, bookmarks, vocabulary, preferences, and downloaded offline dictionaries are stored locally on your device. We do not receive these items unless you explicitly use a feature described below.</p>
@@ -29,20 +31,37 @@
   <h2>Camera and captured text</h2>
   <p>TapSense requests camera access only when you choose camera text capture. Camera frames are used to recognize text and are not retained by TapSense. You can deny or revoke camera access in iOS Settings.</p>
 
-  <h2>Contextual translation</h2>
-  <p>When you request a contextual translation, TapSense may send the selected word, its surrounding sentence, and language codes to our translation service. This information is used to produce the requested result and may be cached on your device to avoid duplicate requests. Do not submit text containing information you do not want processed by that service.</p>
+  <h2>AI-powered features</h2>
+  <p>When you use contextual translation, word-level meaning in context, or the AI tutor (Deep Dive), TapSense sends the relevant word, its surrounding sentence, and language codes to our server, which forwards the request to a large-language model API. The data sent is limited to what is needed to produce the result. We do not use your reading content to train any model, and we do not store it beyond the time needed to return the response. Results may be cached on your device to avoid sending the same request twice.</p>
+  <p>Do not submit text containing sensitive personal information you do not want processed by a third-party AI service.</p>
+
+  <h2>Subscription and payments</h2>
+  <p>TapSense offers an optional paid subscription ("TapSense Pro") processed entirely through Apple's App Store via StoreKit. We do not receive or store your payment card details. Apple handles all billing and payment data under <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>. A free-use counter is stored locally on your device and resets if you reinstall the app.</p>
+
+  <h2>Analytics</h2>
+  <p>TapSense uses <a href="https://telemetrydeck.com/privacy/" rel="noopener">TelemetryDeck</a> to collect anonymised usage signals (e.g. feature taps, paywall impressions, purchase events). TelemetryDeck is designed to be privacy-preserving: signals are hashed with a daily-rotating salt so they cannot be tied back to a specific user or device. No personal identifiers, reading content, or vocabulary data are included in these signals.</p>
 
   <h2>Downloads and network services</h2>
-  <p>When you choose to download an offline dictionary, the dictionary file is retrieved from our hosting provider (Cloudflare). TapSense also uses Apple system services and third-party service providers needed to deliver translation or dictionary downloads. Those providers may process technical connection data such as an IP address under their own privacy policies.</p>
+  <p>When you download an offline dictionary, the file is retrieved from our hosting provider (Cloudflare). Technical connection data such as an IP address may be processed by Cloudflare under their own privacy policy. TapSense does not log or store IP addresses on our own servers.</p>
 
   <h2>Analytics, advertising, and accounts</h2>
   <p>TapSense does not require an account, does not sell personal information, and does not display third-party advertising. We do not intentionally collect precise location, contacts, photos, or browsing history.</p>
 
-  <h2>Children’s privacy</h2>
+  <h2>Your rights</h2>
+  <p>Depending on your location, you may have the right to access, correct, delete, or export personal data we hold about you, and to object to or restrict certain processing. Because TapSense stores almost all data locally on your device, you can exercise most of these rights by clearing app data in iOS Settings. For any remaining requests — for example, asking whether anonymised analytics signals have been recorded — contact us at the address below.</p>
+  <p>If you are in the European Economic Area or the United Kingdom, you may lodge a complaint with your local supervisory authority.</p>
+
+  <h2>Data retention</h2>
+  <p>Data stored on your device persists until you delete the app or clear its data. Anonymised analytics signals processed by TelemetryDeck are retained per <a href="https://telemetrydeck.com/privacy/" rel="noopener">TelemetryDeck's retention policy</a>. AI request data is not retained by our server beyond the duration of the request.</p>
+
+  <h2>Security</h2>
+  <p>We take reasonable technical measures to protect data in transit and at rest. In the event of a data breach that affects your rights and freedoms, we will notify the relevant supervisory authority within the timeframes required by applicable law, and affected users where required.</p>
+
+  <h2>Children's privacy</h2>
   <p>TapSense is not directed to children under 13, and we do not knowingly collect personal information from children.</p>
 
   <h2>Changes to this policy</h2>
-  <p>We may update this policy as the app changes. The revised version will be posted at this address with a new “Last updated” date.</p>
+  <p>We may update this policy as the app changes. The revised version will be posted at this address with a new "Last updated" date.</p>
 
   <h2>Contact</h2>
   <p>Questions about privacy can be sent to <a href="mailto:entispt@gmail.com">entispt@gmail.com</a>.</p>
